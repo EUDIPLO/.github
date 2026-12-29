@@ -47,7 +47,7 @@ npx @eudiplo/cli demo
 ```
 
 This starts a local demo with the API and web client. See the
-[Quick Start](https://docs.eudiplo.dev/cookbooks/foundation) for the
+[Quick Start](https://docs.eudiplo.com/cookbooks/foundation) for the
 standalone CLI and other install options.
 
 ## Repositories
@@ -55,16 +55,16 @@ standalone CLI and other install options.
 | Repository                                          | Description                                                                    |
 | --------------------------------------------------- | ------------------------------------------------------------------------------ |
 | [eudiplo](https://github.com/EUDIPLO/eudiplo)       | Backend, web client, CLI, SDKs and documentation                               |
-| [website](https://github.com/EUDIPLO/website)       | Landing page at eudiplo.dev, CLI installer and published configuration schemas |
+| [website](https://github.com/EUDIPLO/website)       | Landing page at eudiplo.com, CLI installer and published configuration schemas |
 | [wallet-qa](https://github.com/EUDIPLO/wallet-qa)   | Manual test bench for running tests with real EUDI wallets against EUDIPLO     |
 | [governance](https://github.com/EUDIPLO/governance) | Teams and project governance                                                   |
 | [.github](https://github.com/EUDIPLO/.github)       | This profile and the default community files for all repositories              |
 
 ## Links
 
-- 🌐 Website: [eudiplo.dev](https://eudiplo.dev)
-- 📚 Documentation: [docs.eudiplo.dev](https://docs.eudiplo.dev)
-- 🧪 [Wallet compatibility](https://docs.eudiplo.dev/reference/wallet-compatibility)
+- 🌐 Website: [eudiplo.com](https://eudiplo.com)
+- 📚 Documentation: [docs.eudiplo.com](https://docs.eudiplo.com)
+- 🧪 [Wallet compatibility](https://docs.eudiplo.com/reference/wallet-compatibility)
 - 📺 [Webinar recording (September 2025)](https://www.youtube.com/watch?v=GQlvHK-EFlU)
 - 📊 [Project health on LFX Insights](https://insights.linuxfoundation.org/project/eudiplo):
   contributors, maintainer activity and contributing organizations

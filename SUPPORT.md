@@ -1,6 +1,6 @@
 # Getting Help
 
-- **Documentation:** [docs.eudiplo.dev](https://docs.eudiplo.dev) covers
+- **Documentation:** [docs.eudiplo.com](https://docs.eudiplo.com) covers
   setup, configuration, the API and the supported protocols.
 - **Questions:** ask in the [Discord community](https://discord.gg/58ys8XfXDu).
 - **Bugs and feature requests:** open an issue in the affected repository, for
